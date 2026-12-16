@@ -1,0 +1,86 @@
+
+Program: 
+Execute the following commands one by one to complete the experiment.
+# 1. Display current directory
+pwd
+
+# 2. List files
+ls
+
+# 3. Create directory
+mkdir LinuxLab
+
+# 4. Enter directory
+cd LinuxLab
+
+# 5. Create files
+touch file1.txt file2.txt
+
+# 6. Write text into file
+echo "Welcome to Linux Lab" > file1.txt
+
+# 7. Display file contents
+cat file1.txt
+
+# 8. Copy file
+cp file1.txt file3.txt
+
+# 9. Rename file
+mv file3.txt newfile.txt
+
+# 10. List files
+ls
+
+# 11. Display file using more
+more newfile.txt
+
+# 12. Display first lines
+head newfile.txt
+
+# 13. Display last lines
+tail newfile.txt
+
+# 14. Create another directory
+mkdir Test
+
+# 15. Remove empty directory
+rmdir Test
+
+# 16. Delete file
+rm file2.txt
+
+# 17. Return to parent directory
+cd ..
+
+# 18. Display manual
+man ls
+
+All 14 Commands
+
+S.No.	Command	Main Purpose	Syntax
+1	man	Displays the manual or help documentation of a command.	man [command_name]
+2	pwd	Displays the path of the current working directory.	pwd
+3	ls	Lists files and directories.	ls [options] [directory]
+4	cd	Changes the current working directory.	cd [directory_path]
+5	mkdir	Creates a new directory.	mkdir [options] directory_name
+6	rmdir	Removes an empty directory.	rmdir [options] directory_name
+7	touch	Creates an empty file or updates file timestamps.	touch [options] filename
+8	cp	Copies files or directories from one location to another.	cp [options] source destination
+9	mv	Moves or renames files and directories.	mv [options] source destination
+10	rm	Deletes files or directories.	rm [options] filename
+11	cat	Displays or combines the contents of files.	cat [options] filename
+12	more	Displays file contents one screen at a time.	more [options] filename
+13	head	Displays the first 10 lines of a file by default.	head [options] filename
+14	tail	Displays the last 10 lines of a file by default.	tail [options] filename
+
+
+Note: In the syntax, [options] represents optional command flags, while filename, source, destination, and directory name represent user-specified values.
+
+
+Output:
+
+ 
+
+ 
+
+
